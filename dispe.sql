@@ -485,7 +485,7 @@ DELIMITER ;
 -- TRIGGERS
 -- ======================================================
 
--- Trigger to log stock changes
+-- Trigger to log stock changes.
 DELIMITER //
 CREATE TRIGGER after_drug_update
 AFTER UPDATE ON drugs
